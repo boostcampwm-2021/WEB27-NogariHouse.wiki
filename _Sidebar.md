@@ -10,3 +10,64 @@
   - [☀️ 데일리 스크럼](https://github.com/boostcampwm-2021/WEB27-NogariHouse/wiki/%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0#%EF%B8%8F-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 ## 백로그
 - [노션 백로그](https://www.notion.so/mulgyeoljung/102c1945749f47998b62eb3a68ab9df6?v=7af2dcdea1854a1d98e38f7ea6269392)
+## 회의록
+<details>
+<summary> 1주차 회의록  </summary>
+<div markdown="1">
+  - <a href ="">월요일</a><br>
+  - <a href ="">화요일</a><br>
+  - <a href ="">수요일</a><br>
+  - <a href ="">목요일</a><br>
+  - <a href ="">금요일</a><br>
+</div>
+</details>
+<details>
+<summary> 2주차 회의록  </summary>
+<div markdown="1">
+  - <a href ="">월요일</a><br>
+  - <a href ="">화요일</a><br>
+  - <a href ="">수요일</a><br>
+  - <a href ="">목요일</a><br>
+  - <a href ="">금요일</a><br>
+</div>
+</details>
+<details>
+<summary> 3주차 회의록  </summary>
+<div markdown="1">
+  - <a href ="">월요일</a><br>
+  - <a href ="">화요일</a><br>
+  - <a href ="">수요일</a><br>
+  - <a href ="">목요일</a><br>
+  - <a href ="">금요일</a><br>
+</div>
+</details>
+<details>
+<summary> 4주차 회의록  </summary>
+<div markdown="1">
+  - <a href ="">월요일</a><br>
+  - <a href ="">화요일</a><br>
+  - <a href ="">수요일</a><br>
+  - <a href ="">목요일</a><br>
+  - <a href ="">금요일</a><br>
+</div>
+</details>
+<details>
+<summary> 5주차 회의록  </summary>
+<div markdown="1">
+  - <a href ="">월요일</a><br>
+  - <a href ="">화요일</a><br>
+  - <a href ="">수요일</a><br>
+  - <a href ="">목요일</a><br>
+  - <a href ="">금요일</a><br>
+</div>
+</details>
+<details>
+<summary> 6주차 회의록  </summary>
+<div markdown="1">
+  - <a href ="">월요일</a><br>
+  - <a href ="">화요일</a><br>
+  - <a href ="">수요일</a><br>
+  - <a href ="">목요일</a><br>
+  - <a href ="">금요일</a><br>
+</div>
+</details>
