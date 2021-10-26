@@ -13,6 +13,7 @@
 ## 회의록
 <details>
 <summary> 1주차 회의록  </summary>
+<br>
 <div markdown="1">
   - <a href ="">월요일</a><br>
   - <a href ="">화요일</a><br>
@@ -23,6 +24,7 @@
 </details>
 <details>
 <summary> 2주차 회의록  </summary>
+<br>
 <div markdown="1">
   - <a href ="">월요일</a><br>
   - <a href ="">화요일</a><br>
@@ -33,6 +35,7 @@
 </details>
 <details>
 <summary> 3주차 회의록  </summary>
+<br>
 <div markdown="1">
   - <a href ="">월요일</a><br>
   - <a href ="">화요일</a><br>
@@ -43,6 +46,7 @@
 </details>
 <details>
 <summary> 4주차 회의록  </summary>
+<br>
 <div markdown="1">
   - <a href ="">월요일</a><br>
   - <a href ="">화요일</a><br>
@@ -53,6 +57,7 @@
 </details>
 <details>
 <summary> 5주차 회의록  </summary>
+<br>
 <div markdown="1">
   - <a href ="">월요일</a><br>
   - <a href ="">화요일</a><br>
@@ -63,6 +68,7 @@
 </details>
 <details>
 <summary> 6주차 회의록  </summary>
+<br>
 <div markdown="1">
   - <a href ="">월요일</a><br>
   - <a href ="">화요일</a><br>
