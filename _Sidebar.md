@@ -1,5 +1,6 @@
 # [Home](https://github.com/boostcampwm-2021/WEB27-NogariHouse/wiki)
-## Team
+## Team 노가리
+- [Team Notion](https://mulgyeoljung.notion.site/Web27-787abe0637cb4191b0dc0b566e9df276)
 - [그라운드 룰](https://github.com/boostcampwm-2021/WEB27-NogariHouse/wiki/%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
   - [✨ 네이밍 컨벤션](https://github.com/boostcampwm-2021/WEB27-NogariHouse/wiki/%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0#-%EB%84%A4%EC%9D%B4%EB%B0%8D-%EC%BB%A8%EB%B2%A4%EC%85%98)
   - [📌 커밋 컨벤션](https://github.com/boostcampwm-2021/WEB27-NogariHouse/wiki/%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0#-%EB%84%A4%EC%9D%B4%EB%B0%8D-%EC%BB%A8%EB%B2%A4%EC%85%98)
@@ -7,3 +8,5 @@
   - [🐳 생활 수칙](https://github.com/boostcampwm-2021/WEB27-NogariHouse/wiki/%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0#-%EC%83%9D%ED%99%9C-%EC%88%98%EC%B9%99)
   - [👬 코드리뷰](https://github.com/boostcampwm-2021/WEB27-NogariHouse/wiki/%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0#-%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0)
   - [☀️ 데일리 스크럼](https://github.com/boostcampwm-2021/WEB27-NogariHouse/wiki/%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0#%EF%B8%8F-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+## 백로그
+- [노션 백로그](https://www.notion.so/mulgyeoljung/102c1945749f47998b62eb3a68ab9df6?v=7af2dcdea1854a1d98e38f7ea6269392)
