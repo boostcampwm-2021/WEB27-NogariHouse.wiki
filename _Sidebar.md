@@ -24,8 +24,8 @@
 <details>
 <summary> 2주차 회의록  </summary>
 <div markdown="1">
-  - <a href ="">월요일</a><br>
-  - <a href ="">화요일</a><br>
+  - <a href ="https://www.notion.so/mulgyeoljung/6-d698699d62414cf5838728ff6d667efb">월요일</a><br>
+  - <a href ="https://www.notion.so/mulgyeoljung/7-83c7760cb86749faa508ace725ca0e96">화요일</a><br>
   - <a href ="">수요일</a><br>
   - <a href ="">목요일</a><br>
   - <a href ="">금요일</a><br>
