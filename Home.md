@@ -1,4 +1,39 @@
 # Nogari House
+## 🐟 TEAM 노가리 🐟
+- 쓸데없는 여러 말들을 늘어놓으면서 좋은 아이디어를 캐치한다!
+- 하루에 30분 이상씩 '함께' 노가리를 까는 문화
+
+## 🧑🏻‍💻 팀원
+
+|                                **Mulgyeol**                                 |                                 **HanCiHu**                                 |                                 **NEM-NE**                                 |                                 **iHoHyeon**                                 |
+| :-------------------------------------------------------------------------: | :-------------------------------------------------------------------------: | :-------------------------------------------------------------------------: | :-------------------------------------------------------------------------: |
+| <img src="https://avatars.githubusercontent.com/u/59464537?v=4" width="80"> | <img src="https://avatars.githubusercontent.com/u/51700274?v=4" width="80"> | <img src="https://avatars.githubusercontent.com/u/55152516?v=4" width="80"> | <img src="https://github.com/iHoHyeon.png" width="80"> |
+|                    [정물결](https://github.com/Mulgyeol)                    |                    [유찬희](https://github.com/HanCiHu)                     | [임성빈](https://github.com/NEM-NE)|[이호현](https://github.com/iHoHyeon)
+
+
+## 👨🏻‍🏫 프로젝트 소개
+![](https://i.imgur.com/rIsqrQv.png)
+
+`Nogarihouse` 는 캐주얼한 음성 채팅을 위한 장소입니다. 웹을 열면 사람들이 대화하고 다양한 대화를 탐색하는 "방"을 볼 수 있습니다.
+
+이곳은 전 세계의 친구 및 새로운 사람들과 만나 수천 가지 다양한 주제에 대해 이야기하고, 질문하고, 토론하고, 배우고, 즉석 대화를 나눌 수 있는 장소입니다.
+
+우리는 모두를 위한 `Nogarihouse`를 짓고 있으며 세계에 공개하게 되어 기쁩니다! 이제 웹에서 전 세계적으로 사용할 수 있습니다.
+
+우리는 언제나 당신을 기다리고 있습니다. 지금 참여하세요.
+
+![노가리 하우스](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/7aaa9ea1-13ed-4246-90d4-cf2853fc7514/%E1%84%83%E1%85%A1%E1%84%8B%E1%85%AE%E1%86%AB%E1%84%85%E1%85%A9%E1%84%83%E1%85%B3.jpeg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20211029%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211029T021939Z&X-Amz-Expires=86400&X-Amz-Signature=8ddefc880474e507c3e458029233aabce37cbeccc7a72acd118458e153e5f236&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22%25E1%2584%2583%25E1%2585%25A1%25E1%2584%258B%25E1%2585%25AE%25E1%2586%25AB%25E1%2584%2585%25E1%2585%25A9%25E1%2584%2583%25E1%2585%25B3.jpeg%22)
+
+***언제 어디서나 편하게 노가리를 깔 수 있는곳! 노가리 하우스🏖로 놀러오세요***
+
+* 다양한 주제로 다양한 사람들과 노라기를 깔 수 있습니다! 🎤
+* 아직 나의 목소리를 공개하기 수줍다고요? 그럼 익명 음성 채팅 기능을 활용해보세요! 😎 
+* 클럽하우*는 모바일만 지원이 됐죠? 노가리 하우스는 웹에서도 지원이 됩니다! 🛠️
+* 만약 이번에 만난 사람들과 더 노가릴 까고 싶다면? 팔로우 하세요! 🙌
+* 팔로우 말고 그룹지어서 관리하고 싶나요? 클럽을 만드세요! 👋 
+* 가입하기 귀찮으시다고요? 그럼 SNS를 통해 간단히 회원가입해보세요!🤝
+* ⭐ ⭐ ***믿음직한 개발팀*** ⭐ ⭐ 이 노가리 하우스를 만들고 있습니다!
+
 
 ## Team 노가리
 - [Team Notion](https://mulgyeoljung.notion.site/Web27-787abe0637cb4191b0dc0b566e9df276)
