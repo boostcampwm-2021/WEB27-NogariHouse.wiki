@@ -1,3 +1,4 @@
+# Nogari House
 
 ## Team 노가리
 - [Team Notion](https://mulgyeoljung.notion.site/Web27-787abe0637cb4191b0dc0b566e9df276)
