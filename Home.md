@@ -64,9 +64,9 @@
 <div markdown="1">
   - <a href ="https://www.notion.so/mulgyeoljung/6-d698699d62414cf5838728ff6d667efb">월요일</a><br>
   - <a href ="https://www.notion.so/mulgyeoljung/7-83c7760cb86749faa508ace725ca0e96">화요일</a><br>
-  - <a href ="">수요일</a><br>
-  - <a href ="">목요일</a><br>
-  - <a href ="">금요일</a><br>
+  - <a href ="https://www.notion.so/mulgyeoljung/8-0944ef39a7ed41d28dfccf5f35fe144a">수요일</a><br>
+  - <a href ="https://www.notion.so/mulgyeoljung/9-bddabd05513e41e09a8cc5aaa26de492">목요일</a><br>
+  - <a href ="https://www.notion.so/mulgyeoljung/10-80dd6237fe64475597db2bd2e729a462">금요일</a><br>
 </div>
 </details>
 <details>
