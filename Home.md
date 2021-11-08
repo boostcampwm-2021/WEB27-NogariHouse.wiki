@@ -49,7 +49,7 @@
 ## API 명세
 - [노션 API 명세](https://www.notion.so/mulgyeoljung/API-222509061e1e4379b4f939cfcb66e0c2)
 ## 스프린트 회의
-- [2주차]()
+- [2주차](https://github.com/boostcampwm-2021/WEB27-NogariHouse/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)
 - [3주차](https://github.com/boostcampwm-2021/WEB27-NogariHouse/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)
 ## 회의록
 <details>
