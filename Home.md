@@ -48,6 +48,9 @@
 - [노션 백로그](https://www.notion.so/mulgyeoljung/102c1945749f47998b62eb3a68ab9df6?v=7af2dcdea1854a1d98e38f7ea6269392)
 ## API 명세
 - [노션 API 명세](https://www.notion.so/mulgyeoljung/API-222509061e1e4379b4f939cfcb66e0c2)
+## 스프린트 회의
+- [2주차]()
+- [3주차]()
 ## 회의록
 <details>
 <summary> 1주차 회의록  </summary>
