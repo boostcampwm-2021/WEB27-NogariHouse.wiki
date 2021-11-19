@@ -44,6 +44,21 @@
   - [🐳 생활 수칙](https://github.com/boostcampwm-2021/WEB27-NogariHouse/wiki/%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0#-%EC%83%9D%ED%99%9C-%EC%88%98%EC%B9%99)
   - [👬 코드리뷰](https://github.com/boostcampwm-2021/WEB27-NogariHouse/wiki/%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0#-%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0)
   - [☀️ 데일리 스크럼](https://github.com/boostcampwm-2021/WEB27-NogariHouse/wiki/%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0#%EF%B8%8F-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+## Miro 화면 시나리오
+⭐ 클릭하면 이동합니다 ⭐
+[![미로](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/a3a10d99-8b16-4b7a-945f-24879910bc90/test.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20211029%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211029T013931Z&X-Amz-Expires=86400&X-Amz-Signature=d37e84cf3d5492811ffdda800f6ddf4862c84385dba3f189989e4be8490bf28f&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22test.png%22)](https://miro.com/app/board/o9J_lrG6Bpo=/?invite_link_id=398718892664)
+
+
+## Figma 디자인 명세
+
+### Prototype 
+⭐클릭하면 이동합니다⭐
+[![Prototype](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/a0a0f163-0c8e-4c92-b69f-68fd67a188a6/proto.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20211029%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211029T015221Z&X-Amz-Expires=86400&X-Amz-Signature=736846adeac97f8d56c16ed850b611a0cf4547af7da564ac3310eb75fd4753e6&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22proto.png%22)](https://www.figma.com/proto/ARhl2dMSCpAmr5YphswyKk/NogariHouse?node-id=312%3A2&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=312%3A2)
+
+### Design
+⭐클릭하면 이동합니다⭐
+[![Figma](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/5874b037-9c89-4236-b6fc-75b487db85f8/test2.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20211029%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211029T014257Z&X-Amz-Expires=86400&X-Amz-Signature=67be902f70b046e3e114ce2bba2a203388ba42dd4289d32b14f8e4806000c963&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22test2.png%22)](https://www.figma.com/team_invite/redeem/ANw1yOrzCuqoAFNc7NESxV)
+
 ## 백로그
 - [노션 백로그](https://www.notion.so/mulgyeoljung/102c1945749f47998b62eb3a68ab9df6?v=7af2dcdea1854a1d98e38f7ea6269392)
 ## API 명세
