@@ -22,7 +22,7 @@
 
 우리는 언제나 당신을 기다리고 있습니다. 지금 참여하세요.
 
-![노가리 하우스](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/7aaa9ea1-13ed-4246-90d4-cf2853fc7514/%E1%84%83%E1%85%A1%E1%84%8B%E1%85%AE%E1%86%AB%E1%84%85%E1%85%A9%E1%84%83%E1%85%B3.jpeg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20211029%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211029T021939Z&X-Amz-Expires=86400&X-Amz-Signature=8ddefc880474e507c3e458029233aabce37cbeccc7a72acd118458e153e5f236&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22%25E1%2584%2583%25E1%2585%25A1%25E1%2584%258B%25E1%2585%25AE%25E1%2586%25AB%25E1%2584%2585%25E1%2585%25A9%25E1%2584%2583%25E1%2585%25B3.jpeg%22)
+![노가리 하우스](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/db8684d8-e949-4be6-ab3c-cd1470838e1a/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20211123%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211123T025457Z&X-Amz-Expires=86400&X-Amz-Signature=9b3dad5f08ceeca9166839dfcaf315febc78974bcb7f5a3e55f1570e3f8b8b34&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
 
 ***언제 어디서나 편하게 노가리를 깔 수 있는곳! 노가리 하우스🏖로 놀러오세요***
 
