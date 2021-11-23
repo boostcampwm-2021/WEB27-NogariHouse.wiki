@@ -90,28 +90,28 @@
 <details>
 <summary> 3주차 회의록  </summary>
 <div markdown="1">
-  - <a href ="">월요일</a><br>
-  - <a href ="">화요일</a><br>
-  - <a href ="">수요일</a><br>
-  - <a href ="">목요일</a><br>
-  - <a href ="">금요일</a><br>
+  - <a href ="https://www.notion.so/mulgyeoljung/11-96194dff16be4b1b8b2250d2853ef20d">월요일</a><br>
+  - <a href ="https://www.notion.so/mulgyeoljung/12-d017689372a141b985c492204c829217">화요일</a><br>
+  - <a href ="https://www.notion.so/mulgyeoljung/13-412a716bad0b4c14a41cf26b788dbcb6">수요일</a><br>
+  - <a href ="https://www.notion.so/mulgyeoljung/14-0bd342d9c3aa4e29b07906a49cafea6d">목요일</a><br>
+  - <a href ="https://www.notion.so/mulgyeoljung/15-d388c2b09f7c4f43b2415ab0784b5118">금요일</a><br>
 </div>
 </details>
 <details>
 <summary> 4주차 회의록  </summary>
 <div markdown="1">
-  - <a href ="">월요일</a><br>
-  - <a href ="">화요일</a><br>
-  - <a href ="">수요일</a><br>
-  - <a href ="">목요일</a><br>
-  - <a href ="">금요일</a><br>
+  - <a href ="https://www.notion.so/mulgyeoljung/16-325970e0ed044900885c84967ee0a19c">월요일</a><br>
+  - <a href ="https://www.notion.so/mulgyeoljung/17-36f0fe882e07452e9eecc5bef670d628">화요일</a><br>
+  - <a href ="https://www.notion.so/mulgyeoljung/18-02f7f95f203a405ab3d2117783bd35da">수요일</a><br>
+  - <a href ="https://www.notion.so/mulgyeoljung/19-054cc630ca6942e39195f04a342e5c03">목요일</a><br>
+  - <a href ="https://www.notion.so/mulgyeoljung/20-005a0cb54b154de4bb2a3f0225f7460d">금요일</a><br>
 </div>
 </details>
 <details>
 <summary> 5주차 회의록  </summary>
 <div markdown="1">
-  - <a href ="">월요일</a><br>
-  - <a href ="">화요일</a><br>
+  - <a href ="https://www.notion.so/mulgyeoljung/21-88827572e9a94d47b0e1d4eabc9c989a">월요일</a><br>
+  - <a href ="https://www.notion.so/mulgyeoljung/22-f6cb4ea44d064542b15dda34b47742ef">화요일</a><br>
   - <a href ="">수요일</a><br>
   - <a href ="">목요일</a><br>
   - <a href ="">금요일</a><br>
