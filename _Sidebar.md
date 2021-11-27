@@ -10,24 +10,28 @@
 - [노션 회의록](https://www.notion.so/mulgyeoljung/eff62dc7b883415eb8b9c9c188c4302f)
 
 <details>
-  <summary>스프린트 회의</summary>
+  <summary>🔥스프린트 회의</summary>
 
-  * [2주차](./2주차-스프린트-회의)
-  * [3주차](./3주차-스프린트-회의)
-  * [4주차](./4주차-스프린트-회의)
-  * [5주차](./5주차-스프린트-회의)
-
-</details>
-
-<details>
-  <summary>기술 블로그</summary>
-
-  * []()
+  * [2주차](https://github.com/boostcampwm-2021/WEB27-NogariHouse/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)
+  * [3주차](https://github.com/boostcampwm-2021/WEB27-NogariHouse/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)
+  * [4주차](https://github.com/boostcampwm-2021/WEB27-NogariHouse/wiki/4%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)
+  * [5주차](https://github.com/boostcampwm-2021/WEB27-NogariHouse/wiki/5%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)
 
 </details>
 
 <details>
-  <summary>회고록</summary>
+  <summary>🌟기술 블로그</summary>
+
+  * [노가리하우스의 hooks : useFetchItems](https://github.com/boostcampwm-2021/WEB27-NogariHouse/wiki/%EB%85%B8%EA%B0%80%EB%A6%AC%ED%95%98%EC%9A%B0%EC%8A%A4%EC%9D%98-hooks-:-useFetchItems)
+  * [무한스크롤 로직 개선 (feat. intersection observer)](https://github.com/boostcampwm-2021/WEB27-NogariHouse/wiki/%EB%AC%B4%ED%95%9C-%EC%8A%A4%ED%81%AC%EB%A1%A4-%EB%A1%9C%EC%A7%81-%EA%B0%9C%EC%84%A0-(feat.-intersection-observer))
+  * [검색 요청 방식 개선 (feat. Debouncing)](https://github.com/boostcampwm-2021/WEB27-NogariHouse/wiki/%EA%B2%80%EC%83%89-%EC%9A%94%EC%B2%AD-%EB%B0%A9%EC%8B%9D-%EA%B0%9C%EC%84%A0-(feat.-Debouncing))
+  * [Github Action으로 자동 배포](https://github.com/boostcampwm-2021/WEB27-NogariHouse/wiki/Github-Action%EC%9C%BC%EB%A1%9C-%EC%9E%90%EB%8F%99-%EB%B0%B0%ED%8F%AC)
+
+
+</details>
+
+<details>
+  <summary>🧘‍♂️회고록</summary>
 
   * [1주차](https://mulgyeoljung.notion.site/5-377dec3214af419ba418fd0bea952b11)
   * [2주차](https://mulgyeoljung.notion.site/10-80dd6237fe64475597db2bd2e729a462)
