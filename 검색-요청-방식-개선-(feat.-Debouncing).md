@@ -46,7 +46,7 @@
     	<SearchInput 
     		ref={inputKeywordRef} 
     		placeholder="🔍 Search ClubHouse" 
-    		onChange={onChangeHandler} 
+    		onChange={searchRequestHandler} 
     	/>
     	...
     ```
