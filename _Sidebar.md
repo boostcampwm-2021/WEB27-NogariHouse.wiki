@@ -26,6 +26,7 @@
   * [무한스크롤 로직 개선 (feat. intersection observer)](https://github.com/boostcampwm-2021/WEB27-NogariHouse/wiki/%EB%AC%B4%ED%95%9C-%EC%8A%A4%ED%81%AC%EB%A1%A4-%EB%A1%9C%EC%A7%81-%EA%B0%9C%EC%84%A0-(feat.-intersection-observer))
   * [검색 요청 방식 개선 (feat. Debouncing)](https://github.com/boostcampwm-2021/WEB27-NogariHouse/wiki/%EA%B2%80%EC%83%89-%EC%9A%94%EC%B2%AD-%EB%B0%A9%EC%8B%9D-%EA%B0%9C%EC%84%A0-(feat.-Debouncing))
   * [Github Action으로 자동 배포](https://github.com/boostcampwm-2021/WEB27-NogariHouse/wiki/Github-Action%EC%9C%BC%EB%A1%9C-%EC%9E%90%EB%8F%99-%EB%B0%B0%ED%8F%AC)
+  * [Ncloud Object Storage 이용하기, 프로필 사진 변경]https://github.com/boostcampwm-2021/WEB27-NogariHouse/wiki/%5B%ED%94%84%EB%A1%9C%ED%95%84-%EC%82%AC%EC%A7%84-%EB%B3%80%EA%B2%BD%5D-Ncloud-ObjectStorage%EC%97%90-%EC%9D%B4%EB%AF%B8%EC%A7%80-%ED%8C%8C%EC%9D%BC-%EC%97%85%EB%A1%9C%EB%93%9C-%ED%95%98%EA%B8%B0
 
 
 </details>
