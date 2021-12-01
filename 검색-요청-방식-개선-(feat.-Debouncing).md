@@ -2,7 +2,7 @@
 
 노가리 하우스는 사용자 경험을 위해서 클릭이 없는 자동 검색기능을 제공하고 있습니다.
 
-![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/226600e4-18e8-4b01-a703-219d61da8181/Untitled.gif?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20211127%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211127T073654Z&X-Amz-Expires=86400&X-Amz-Signature=069bf7fbc11bfb06239dcc3965620dd8c3c05276b1a19e9a87482b2151493f4f&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.gif%22&x-id=GetObject)
+![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/226600e4-18e8-4b01-a703-219d61da8181/Untitled.gif?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20211201%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211201T062955Z&X-Amz-Expires=86400&X-Amz-Signature=41fa7be216ca022b52613b18b92c05dc986ea023368fc7dc7d4c05ab5365cf1f&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.gif%22&x-id=GetObject)
 
 겉보기에는 크게 문제가 없었으나 멘토님이 개선의 여지가 있다고 언질을 주셨고 우리도 개선하자고 이야기가 나왔던 부분이었기 때문에 서비스의 잠재적인 부작용을 줄이는 방식으로 개선하게 되었습니다.
 
