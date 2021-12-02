@@ -1,14 +1,10 @@
 # Github Action으로 자동 배포
 
 ### Github Action에서의 용어
-
-<details>
-  <summary>more</summary>
-    - **workflow: 프로젝트의 build, test, package release, deploy를 위한 프로세스입니다.** workflow를 만들어 저장하면 Github Actions에서 이 파일을 읽서 사용자가 custom 한 작업들을 실행합니다. yml 파일로 되어있습니다.
-    - **on (evnet):** **workflow에서 감지하는 이벤트**를 나타냅니다. 프로젝트를 push, pr 등을 할 때 workeflow를 실행시키는 이벤트를 정의합니다. 세부적으로 어떤 branch 일 때, Tag 등을 정할 수 있습니다.
-    - **jobs:** workflow는 하나 이상의 job으로 구성되며, job은 **가상 OS(인스턴스)에서 여러 steps를 실행할 수 있는 작업 단위입니다.** 여러 개를 만들 경우 **병렬**로 작업을 실행합니다.
-    - **steps: 작업순서를 나타냅니다.** step은 **uses, run**으로 나뉘는데, **uses**는 **다른 사람들이 만들어놓은 명령어를 실행하는 것**입니다. **run**은 **mkdir, cd 등과 같은 명령어를 실행**할 수 있습니다.
-</details>
+- **workflow: 프로젝트의 build, test, package release, deploy를 위한 프로세스입니다.** workflow를 만들어 저장하면 Github Actions에서 이 파일을 읽서 사용자가 custom 한 작업들을 실행합니다. yml 파일로 되어있습니다.
+- **on (evnet):** **workflow에서 감지하는 이벤트**를 나타냅니다. 프로젝트를 push, pr 등을 할 때 workeflow를 실행시키는 이벤트를 정의합니다. 세부적으로 어떤 branch 일 때, Tag 등을 정할 수 있습니다.
+- **jobs:** workflow는 하나 이상의 job으로 구성되며, job은 **가상 OS(인스턴스)에서 여러 steps를 실행할 수 있는 작업 단위입니다.** 여러 개를 만들 경우 **병렬**로 작업을 실행합니다.
+- **steps: 작업순서를 나타냅니다.** step은 **uses, run**으로 나뉘는데, **uses**는 **다른 사람들이 만들어놓은 명령어를 실행하는 것**입니다. **run**은 **mkdir, cd 등과 같은 명령어를 실행**할 수 있습니다.
 
 ### 적용 방향
 
