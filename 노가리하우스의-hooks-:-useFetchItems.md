@@ -221,7 +221,7 @@ function ActivityView() {
 
 위는 최근 알림 내역을 나타내주는 view 컴포넌트 입니다.
 
-![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/614131fe-c10f-4678-b814-3fa0af44a661/Untitled.gif?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20211127%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211127T072645Z&X-Amz-Expires=86400&X-Amz-Signature=c95c56b10f4e21d5c9d641668dec8349bd86074a40731d3cdc3b2065dfdc66e4&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.gif%22&x-id=GetObject)
+![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/614131fe-c10f-4678-b814-3fa0af44a661/Untitled.gif?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20211206%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211206T051034Z&X-Amz-Expires=86400&X-Amz-Signature=ad08e057d774a5757442f0020eef095200ad008dda4b12af1de88afaa9bab31d&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.gif%22&x-id=GetObject)
 
 가운데 나타내는 아이템 목록을 무한 스크롤로 제공하기 위한 코드를 hooks 로 모두 감출 수 있게 되어 view 컴포넌트의 역할에 조금 더 충실한 코드를 만들 수 있게 되었습니다!
 
