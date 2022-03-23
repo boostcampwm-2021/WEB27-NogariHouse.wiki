@@ -117,7 +117,7 @@ return (
 
 리스트 최하단에 ObserverBlock이라는 div엘리먼트를 만들어서 `targetRef`를 등록해주었습니다!
 
-![ob.gif](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/5347007b-70a5-4cfb-b105-9d97e0da4b93/ob.gif?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20211206%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211206T051118Z&X-Amz-Expires=86400&X-Amz-Signature=31bc60ff6c45dae888a60703e8fe0fe12ce896ad4dea52e8a73dec9806f2c7e9&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22ob.gif%22&x-id=GetObject)
+![ob.gif](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/5347007b-70a5-4cfb-b105-9d97e0da4b93/ob.gif?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220323%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220323T024316Z&X-Amz-Expires=86400&X-Amz-Signature=62cccbdb0fd55a0df0bfd6bc30e30f44077cae54527ab454b1e7fd4be43270c9&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22ob.gif%22&x-id=GetObject)
 
 ### 참고자료
 
